@@ -1,9 +1,9 @@
 # Privacy Policy & Data Protection Disclosure
 
 **Extension Name:** PortalBridge Autofill  
-**Version:** 2.2.0  
+**Version:** 2.3.0  
 **Effective Date:** November 2026  
-**Last Updated:** December 1, 2026  
+**Last Updated:** December 3, 2026  
 
 ---
 
@@ -15,9 +15,9 @@ PortalBridge Autofill is an insurance agency productivity extension. Its sole pu
 ## 2. Zero Policyholder Data Egress Guarantee
 * **Client Documents & Vault Stay Strictly on Your Device:** All PDF reading, XFA/AcroForm filling, Excel/CSV parsing, email/note extraction, E&O audits, and policyholder form population execute exclusively inside your browser (`ArrayBuffer` in RAM). Active session records remain in RAM with 1-click clearing (`Clear`) and automatic inactivity wipe. If you explicitly choose to save a client for reuse (**Saved Clients**), or save domain defaults / selector links (**Saved Links**), those records are stored **only locally on your device in browser `IndexedDB`** (`PortalBridgeTeachDB`) and can be deleted anytime. **Zero PDF files, insured names, FEINs, VINs, addresses, or loss histories are transmitted to or stored on any external server.**
 * **Zero Personal Account Data & Live Privacy Receipt:** PortalBridge does **not** require email signup, user profiles, passwords, IP logging, or geolocation tracking. Users can inspect the **Live Privacy Receipt** at any time via **Settings (`⚙️`) → 100% Local & Private** (`Values sent: 0 | Client bytes sent: 0`).
-* **Stateless Mapping & Anonymous Seat Licensing:** When activating a license or resolving unmapped carrier form labels, PortalBridge communicates with its Supabase Edge Functions strictly to:
-  1. Verify cryptographic Ed25519 license keys against server UTC time and an anonymous random browser `device_id` (`pb_licenses` / `pb_license_devices`).
-  2. Supply static ACORD schema rules and map **empty carrier portal form labels/attributes** (never field values or policyholder data) statelessly in server RAM.
+* **Stateless Mapping & Anonymous Cryptographic Seat Licensing:** When activating a license or resolving unmapped carrier form labels, PortalBridge communicates with its Supabase Edge Functions strictly to:
+  1. Verify cryptographic Ed25519 license keys against server UTC time and a hardware/browser-bound non-exportable WebCrypto ECDSA P-256 public key (`pb_licenses` / `pb_license_devices`), plus optional one-way SHA-256 hashed AMS workspace identifiers (never raw URLs, agency PII, or client names) to enforce licensed agency boundaries.
+  2. Supply static ACORD schema rules, map **empty carrier portal form labels/attributes** (never field values or policyholder data) statelessly in server RAM, and optionally notarize a 32-byte SHA-256 hash of local E&O Proof summaries (`notarize-eo-proof`) without transmitting PDF contents.
 * **Opt-In Public Registry Enrichment:** Only when explicitly clicked by the user, PortalBridge queries public USDOT/MC carrier safety snapshots from the FMCSA registry (`safer.fmcsa.dot.gov`) using solely the public USDOT/MC identifier.
 * **No Third-Party Analytics, Ads, or Cloud LLM Sharing:** PortalBridge contains no advertising SDKs, cloud LLM uploads, analytics trackers, or behavioral telemetry.
 
