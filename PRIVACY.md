@@ -3,7 +3,7 @@
 **Extension Name:** PortalBridge Autofill  
 **Version:** 3.2.2  
 **Effective Date:** November 2026  
-**Last Updated:** December 22, 2026  
+**Last Updated:** December 24, 2026  
 
 ---
 
@@ -47,5 +47,5 @@ PortalBridge requests only the minimum permissions required for its single purpo
 
 ## 5. Contact & Inquiries
 If you have questions regarding this privacy disclosure, please contact:
-* **Support & Issues:** https://github.com/sjinsuretech/Portal-Bridge/issues
-* **Live Privacy Policy URL:** https://github.com/sjinsuretech/Portal-Bridge/blob/main/PRIVACY.md
+* **Support & Issues:** [https://github.com/sjinsuretech/Portal-Bridge/issues](https://github.com/sjinsuretech/Portal-Bridge/issues)
+* **Live Privacy Policy URL:** [https://github.com/sjinsuretech/Portal-Bridge/blob/main/PRIVACY.md](https://github.com/sjinsuretech/Portal-Bridge/blob/main/PRIVACY.md)
