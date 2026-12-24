@@ -1,7 +1,7 @@
 # Privacy Policy & Data Protection Disclosure
 
 **Extension Name:** PortalBridge Autofill  
-**Version:** 3.2.1  
+**Version:** 3.2.2  
 **Effective Date:** November 2026  
 **Last Updated:** December 22, 2026  
 
